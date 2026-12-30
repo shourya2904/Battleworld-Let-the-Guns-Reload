@@ -1,0 +1,23 @@
+{
+  "name": "battleworld-let-the-guns-reload",
+  "version": "1.0.0",
+  "description": "A four-player local jetpack arena with three computer-controlled opponents.",
+  "scripts": {
+    "test": "node smoke.mjs",
+    "build": "node build.mjs",
+    "start": "python -m http.server 3000 --bind 0.0.0.0 --directory dist"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@fontsource/barlow-condensed": "^6.0.1",
+    "@fontsource/rajdhani": "^6.0.0",
+    "esbuild": "^0.28.2",
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.3"
+  }
+}

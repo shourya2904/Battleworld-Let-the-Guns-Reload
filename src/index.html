@@ -1,0 +1,41 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><title>BATTLEWORLD LET THE GUN'S RELOAD</title><link rel="icon" href="data:,"><style>/*CSS*/</style></head><body>
+<div id="sky" class="land"><img alt=""></div>
+<main id="lobby">
+<div id="sparks"></div>
+<header>
+<div class="brand" role="img" aria-label="BATTLEWORLD LET THE GUN'S RELOAD"><svg viewBox="0 0 72 68" fill="currentColor"><path d="M0 7H68L58 20H13ZM15 25H51L42 37H26ZM31 42L41 42L69 6L56 44L43 61Z"/><path d="M0 7L20 8L34 61L19 42Z"/></svg><div>BATTLE<span>WORLD</span> <small>LET THE GUN'S RELOAD</small></div></div>
+<nav>
+<button id="controls" data-icon="keys" title="Controls">Controls</button>
+<button id="audio" data-icon="volume" title="Sound"></button>
+<button id="options" data-icon="gear" title="Settings"></button>
+<button id="expand" data-icon="expand" title="Fullscreen"></button>
+</nav>
+</header>
+<section id="figure">
+<img id="still" alt=""><canvas id="hero" hidden></canvas>
+</section>
+<section class="side left">
+<h2>Select fighter</h2>
+<div id="roster"></div>
+</section>
+<section class="side right">
+<h2>Battleworld <small id="index"></small></h2>
+<div id="map">
+<button id="choose" aria-label="Choose battleworld"><div class="land"><img alt=""></div><strong id="mapName"></strong></button>
+<button id="prev" data-icon="left" title="Previous world"></button>
+<button id="next" data-icon="right" title="Next world"></button>
+<div id="marks"></div>
+</div>
+<div class="mode"><span data-icon="target">Free for all</span><span data-icon="users">3 bots</span></div>
+<button class="primary" id="battle">Battle <svg viewBox="0 0 44 40" fill="currentColor"><path d="M1 3H13L25 20L13 37H1L13 20ZM19 3H31L43 20L31 37H19L31 20Z"/></svg></button>
+</section>
+<div id="rotate" data-icon="rotate">Drag to rotate</div>
+</main>
+<div id="play" hidden>
+<canvas id="field"></canvas>
+<button id="pause" title="Pause" data-icon="pause"></button>
+<div id="sticks" hidden><div id="move"><b></b></div><div id="aim"><b></b></div><button id="grenade" title="Grenade" data-icon="bomb"></button></div>
+</div>
+<dialog id="modal"><button id="close" title="Close" data-icon="close"></button><div id="content"></div></dialog>
+<script>/*GAME*/</script>
+</body></html>
