@@ -2,6 +2,18 @@
 
 A single-player browser shooter with jetpacks. Choose one of four fighters, pick a battleworld and press **Battle**. Fight the three remaining pilots in a free-for-all. The first to ten eliminations wins. At three minutes, the highest score wins. A tie for first is a draw.
 
+## Game gallery
+
+### Battleworlds
+
+![Sky Citadel, Eclipse Forge, Jade Ruins and Neon Rift](assets/worlds.png)
+
+### Fighters
+
+| Carry | Mythpat | Techno | Total Gaming |
+| --- | --- | --- | --- |
+| ![Carry](assets/0-poster.webp) | ![Mythpat](assets/1-poster.webp) | ![Techno](assets/2-poster.webp) | ![Total Gaming](assets/3-poster.webp) |
+
 ## Play
 
 Open `dist/index.html` directly in a current browser. The build contains the code, skies, fighters, fonts and third-party notices. No backend, account or network connection is needed. Landscape orientation gives a wider view on a phone.
